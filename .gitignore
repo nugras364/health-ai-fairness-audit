@@ -1,0 +1,23 @@
+# Local ignores
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs and trained artifacts (do NOT commit)
+outputs/
+
+# DVC cache and temporary
+.dvc/cache/
+/tmp/
+
+# Editor files
+.vscode/
+*.swp
