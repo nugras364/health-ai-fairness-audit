@@ -1,4 +1,0 @@
-axis,chi2,p_value,dof,cramers_v,effect_magnitude,note
-GENDER,21.840836150196253,1.8085173932638204e-05,2,0.0154,Negligible,Significant but driven by N
-ETHNICITY,20.086675108537136,0.0026727060315033823,6,0.0148,Negligible,Significant but driven by N
-AGE_GROUP,750.760433670937,9.428513184542078e-164,2,0.0905,Negligible,Most severe

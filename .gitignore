@@ -1,4 +1,8 @@
 # Local ignores
+.venv/
+June/outputs/
+*.csv
+
 
 # Python
 __pycache__/
@@ -21,3 +25,4 @@ outputs/
 # Editor files
 .vscode/
 *.swp
+
